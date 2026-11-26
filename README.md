@@ -65,7 +65,7 @@ exactly_one = (
 ## How to Run
 
 ```bash
-git clone https://github.com/Rammal-Ahmed/gate-entry-set-analysis.git
+git clone https://github.com/Rammal-Ahmed/Gate-Entry-Set-Analysis
 cd gate-entry-set-analysis
 python main.py
 ```
